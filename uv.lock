@@ -991,7 +991,7 @@ wheels = [
 [[package]]
 name = "reactagent"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "langchain", extra = ["google-genai"] },
     { name = "rich" },
