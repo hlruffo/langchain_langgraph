@@ -1,0 +1,8 @@
+[project]
+name = "langchain"
+version = "0.1.0"
+description = "Estudos sobre langchain e langraph"
+readme = "README.md"
+authors = [{ name = "Hugo L Ruffo" }]
+requires-python = ">=3.14"
+dependencies = []
